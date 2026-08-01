@@ -165,8 +165,8 @@ const faqItems = [
           تنها مرجع رسمی ارائه خدمات سوشیال ایران، وب‌سایت و کانال رسمی تلگرام این مجموعه است.
         </p>
         <p style={{ margin: 0, lineHeight: 1.8 }}>
-          وب‌سایت رسمی: <strong>followeran.ir</strong>
-          <br />کانال تلگرام: <strong>followeran</strong>
+          وب‌سایت رسمی: <strong>socialiran.ir</strong>
+          <br />کانال تلگرام: <strong>سوشیال ایران</strong>
         </p>
       </div>
     )
