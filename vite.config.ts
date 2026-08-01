@@ -2,7 +2,10 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
+const repoName = 'social-iran'
+
 export default defineConfig({
+  base: process.env.GITHUB_ACTIONS ? `/${repoName}/` : '/',
   plugins: [
     react(),
     VitePWA({
@@ -11,7 +14,7 @@ export default defineConfig({
       manifest: {
         name: 'سوشیال ایران',
         short_name: 'SocialIran',
-        start_url: '/',
+        start_url: './',
         display: 'standalone',
         background_color: '#050505',
         theme_color: '#050505',
