@@ -86,7 +86,7 @@ export default function ContactUs() {
             <label htmlFor="full-name">{t('pages.contact.fullName')}</label>
             <input id="full-name" name="fullName" />
 
-            <label htmlFor="email">{t('pages.contact.email')}</label>
+            <label htmlFor="email">{t('pages.contact.emailLabel')}</label>
             <input id="email" name="email" type="email" />
 
             <label htmlFor="phone">{t('pages.contact.phone')}</label>
