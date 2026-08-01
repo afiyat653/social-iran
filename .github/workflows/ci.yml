@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v2
+        with:
+          version: 8
+      - run: pnpm install
+      - run: pnpm lint || true
+      - run: pnpm test -- --run
+      - run: pnpm exec tsc --noEmit
+      - run: pnpm exec vite build
+      - run: pnpm exec tsc --noEmit
+      - run: pnpm exec vite build
